@@ -98,13 +98,13 @@ spring.jpa.show-sql=true
 
 ### 4️⃣ Run the Application
 
-Run the main class:
+Run the main class in IDE:
 
 ```
 EmployeeMasterApplication.java
 ```
 
-Or using Maven:
+Or using Maven (Install Maven if not installed):
 
 ```bash
 mvn spring-boot:run
@@ -129,9 +129,9 @@ http://localhost:8080/h2-console
 Use:
 
 ```
-JDBC URL: jdbc:h2:mem:testdb
-Username: sa
-Password: (leave empty)
+JDBC URL: jdbc:h2:mem:employeedb
+Username: <your user name>
+Password: <your password>
 ```
 
 Click **Connect**.
