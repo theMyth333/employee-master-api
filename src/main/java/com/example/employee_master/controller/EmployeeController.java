@@ -6,6 +6,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
+@CrossOrigin(origins = "*") // Allow requests from any origin like website (for development purposes)
 @RestController
 @RequestMapping("/employees")
 public class EmployeeController {
